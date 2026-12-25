@@ -1,0 +1,237 @@
+[
+  {
+    "id": "fruit-easy",
+    "name": "水果",
+    "difficulty": "簡單",
+    "cols": 4,
+    "rows": 3,
+    "cards": [
+      {
+        "type": "emoji",
+        "value": "🍎"
+      },
+      {
+        "type": "emoji",
+        "value": "🍌"
+      },
+      {
+        "type": "emoji",
+        "value": "🍇"
+      },
+      {
+        "type": "emoji",
+        "value": "🍓"
+      },
+      {
+        "type": "emoji",
+        "value": "🍉"
+      },
+      {
+        "type": "emoji",
+        "value": "🍍"
+      },
+      {
+        "type": "emoji",
+        "value": "🍑"
+      },
+      {
+        "type": "emoji",
+        "value": "🍒"
+      }
+    ]
+  },
+  {
+    "id": "clothes-normal",
+    "name": "服飾",
+    "difficulty": "普通",
+    "cols": 6,
+    "rows": 5,
+    "cards": [
+      {
+        "type": "emoji",
+        "value": "👕"
+      },
+      {
+        "type": "emoji",
+        "value": "👖"
+      },
+      {
+        "type": "emoji",
+        "value": "👗"
+      },
+      {
+        "type": "emoji",
+        "value": "👔"
+      },
+      {
+        "type": "emoji",
+        "value": "🧥"
+      },
+      {
+        "type": "emoji",
+        "value": "👘"
+      },
+      {
+        "type": "emoji",
+        "value": "👙"
+      },
+      {
+        "type": "emoji",
+        "value": "🧣"
+      },
+      {
+        "type": "emoji",
+        "value": "🧤"
+      },
+      {
+        "type": "emoji",
+        "value": "🧦"
+      },
+      {
+        "type": "emoji",
+        "value": "👒"
+      },
+      {
+        "type": "emoji",
+        "value": "🎩"
+      },
+      {
+        "type": "emoji",
+        "value": "🧢"
+      },
+      {
+        "type": "emoji",
+        "value": "👟"
+      },
+      {
+        "type": "emoji",
+        "value": "👠"
+      },
+      {
+        "type": "emoji",
+        "value": "👢"
+      },
+      {
+        "type": "emoji",
+        "value": "🥿"
+      },
+      {
+        "type": "emoji",
+        "value": "👚"
+      },
+      {
+        "type": "emoji",
+        "value": "🩳"
+      },
+      {
+        "type": "emoji",
+        "value": "🥻"
+      }
+    ]
+  },
+  {
+    "id": "catdog-hard",
+    "name": "貓狗",
+    "difficulty": "困難",
+    "cols": 8,
+    "rows": 6,
+    "cards": [
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/01.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/02.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/03.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/04.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/05.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/06.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/07.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/08.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/09.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/10.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/11.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/12.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/13.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/14.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/15.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/16.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/17.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/18.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/19.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/20.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/21.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/22.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/23.svg"
+      },
+      {
+        "type": "image",
+        "src": "assets/cards/catdog/24.svg"
+      }
+    ]
+  }
+]

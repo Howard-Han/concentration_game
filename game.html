@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>記憶翻牌小遊戲</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@900&family=Noto+Sans+TC:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1 id="title"></h1>
+        <p class="sub" id="sub"></p>
+      </div>
+      <a class="chip" href="index.html">← 關卡</a>
+    </div>
+    <div class="hud">
+      <span class="chip">時間 <strong id="time">00:00.0</strong></span>
+      <span class="chip">步數 <strong id="moves">0</strong></span>
+      <button class="chip restart">↻ 重來</button>
+    </div>
+    <main id="board" class="board"></main>
+    <section class="top3">
+      <h2>我的前三佳</h2>
+      <ol id="scores"></ol>
+    </section>
+  </div>
+
+  <div id="result" class="overlay" hidden>
+    <div class="win">
+      <h2>過關！</h2>
+      <div class="ticket">
+        <div class="rank" id="win-rank"></div>
+        <div class="big" id="win-time"></div>
+        <div class="row"><span>步數</span><b id="win-moves"></b></div>
+        <div class="row"><span>上次最佳</span><b id="win-prev"></b></div>
+      </div>
+      <button class="btn p restart">再玩一次</button>
+      <a class="btn g" href="index.html">回關卡列表</a>
+    </div>
+  </div>
+
+  <script src="js/common.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

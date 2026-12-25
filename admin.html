@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>關卡管理｜記憶翻牌小遊戲</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@900&family=Noto+Sans+TC:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>關卡管理</h1>
+    <p class="sub">新增的關卡會直接寫入 GitHub repo，約 1 分鐘後所有玩家都看得到。</p>
+
+    <section id="login" class="panel">
+      <label>GitHub Token <input id="token" type="password" autocomplete="off"></label>
+      <button id="login-btn" class="btn p">驗證</button>
+      <p id="login-msg" class="msg"></p>
+      <details>
+        <summary>如何申請 Token</summary>
+        <ol>
+          <li>GitHub 右上角頭像 → Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token。</li>
+          <li>Repository access 選「Only select repositories」，只勾選 concentration_game。</li>
+          <li>Permissions → Repository permissions → Contents 設為「Read and write」。</li>
+          <li>設定到期日後產生，複製貼到上方欄位。Token 只存在這個分頁，關掉分頁就會清除。</li>
+        </ol>
+      </details>
+    </section>
+
+    <form id="level-form" class="panel" hidden>
+      <label>關卡 ID（英數與 -，用於網址與圖片資料夾）<input id="f-id" required pattern="[a-z0-9\-]+"></label>
+      <label>名稱<input id="f-name" required></label>
+      <label>難度<input id="f-diff" list="diffs" required></label>
+      <datalist id="diffs"><option>簡單</option><option>普通</option><option>困難</option></datalist>
+      <div class="inline">
+        <label>欄數<input id="f-cols" type="number" min="2" max="10" value="4" required></label>
+        <label>列數<input id="f-rows" type="number" min="2" max="10" value="3" required></label>
+      </div>
+      <label>Emoji 牌面（直接貼上，空白會忽略）<textarea id="f-emoji" rows="2"></textarea></label>
+      <label>圖片牌面<input id="f-images" type="file" accept="image/*" multiple></label>
+      <div id="preview" class="preview"></div>
+      <p id="check" class="msg"></p>
+      <button id="save-btn" class="btn p" type="submit">新增關卡並發布</button>
+      <p id="save-msg" class="msg"></p>
+    </form>
+  </div>
+
+  <script src="js/common.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

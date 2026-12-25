@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>記憶翻牌小遊戲</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@900&family=Noto+Sans+TC:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>記憶翻牌小遊戲</h1>
+    <p class="sub">選一個關卡開始挑戰，翻出成對的圖案</p>
+    <main id="levels"></main>
+  </div>
+  <script src="js/common.js"></script>
+  <script>
+    function icon(face) {
+      return face.type === 'image' ? `<img src="${esc(face.src)}" alt="">` : esc(face.value);
+    }
+    loadLevels().then(levels => {
+      const groups = {};
+      for (const l of levels) (groups[l.difficulty] ||= []).push(l);
+      document.getElementById('levels').innerHTML = Object.entries(groups).map(([diff, list]) => `
+        <section class="diff">
+          <h2>${esc(diff)}</h2>
+          <div class="levels">${list.map(l => {
+            const best = getScores(l.id)[0];
+            return `<a class="lv" href="game.html?level=${encodeURIComponent(l.id)}">
+              <span class="ico">${icon(l.cards[0])}</span>
+              <div><b>${esc(l.name)}<span class="pill">${esc(diff)}</span></b><small>${l.cols}×${l.rows}・${l.cols * l.rows / 2} 對</small></div>
+              <div class="best">最佳<strong>${best ? formatTime(best.ms) : '—'}</strong></div>
+            </a>`;
+          }).join('')}</div>
+        </section>`).join('');
+    });
+  </script>
+</body>
+</html>
