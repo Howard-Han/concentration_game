@@ -138,132 +138,99 @@
     "cards": [
       {
         "type": "image",
-        "src": "assets/cards/catdog/01.svg"
+        "src": "assets/cards/catdog/01.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/02.svg"
+        "src": "assets/cards/catdog/02.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/03.svg"
+        "src": "assets/cards/catdog/03.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/04.svg"
+        "src": "assets/cards/catdog/04.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/05.svg"
+        "src": "assets/cards/catdog/05.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/06.svg"
+        "src": "assets/cards/catdog/06.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/07.svg"
+        "src": "assets/cards/catdog/07.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/08.svg"
+        "src": "assets/cards/catdog/08.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/09.svg"
+        "src": "assets/cards/catdog/09.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/10.svg"
+        "src": "assets/cards/catdog/10.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/11.svg"
+        "src": "assets/cards/catdog/11.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/12.svg"
+        "src": "assets/cards/catdog/12.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/13.svg"
+        "src": "assets/cards/catdog/13.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/14.svg"
+        "src": "assets/cards/catdog/14.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/15.svg"
+        "src": "assets/cards/catdog/15.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/16.svg"
+        "src": "assets/cards/catdog/16.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/17.svg"
+        "src": "assets/cards/catdog/17.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/18.svg"
+        "src": "assets/cards/catdog/18.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/19.svg"
+        "src": "assets/cards/catdog/19.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/20.svg"
+        "src": "assets/cards/catdog/20.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/21.svg"
+        "src": "assets/cards/catdog/21.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/22.svg"
+        "src": "assets/cards/catdog/22.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/23.svg"
+        "src": "assets/cards/catdog/23.jpg"
       },
       {
         "type": "image",
-        "src": "assets/cards/catdog/24.svg"
-      }
-    ]
-  },
-  {
-    "id": "newgame-01",
-    "name": "遊戲1",
-    "difficulty": "簡單",
-    "cols": 4,
-    "rows": 3,
-    "cards": [
-      {
-        "type": "emoji",
-        "value": "🥰"
-      },
-      {
-        "type": "emoji",
-        "value": "🙂"
-      },
-      {
-        "type": "emoji",
-        "value": "🤔"
-      },
-      {
-        "type": "emoji",
-        "value": "😶‍🌫️"
-      },
-      {
-        "type": "emoji",
-        "value": "😫"
-      },
-      {
-        "type": "emoji",
-        "value": "🫠"
+        "src": "assets/cards/catdog/24.jpg"
       }
     ]
   }

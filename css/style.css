@@ -215,6 +215,7 @@ button.chip:active, a.chip:active, .lv:active, .btn.p:active:not(:disabled) { tr
   border: 2px solid var(--ink);
   border-radius: 10px;
   background: #fff;
+  color: var(--ink);
   font: 16px var(--sans);
 }
 .panel details { margin-top: 16px; font-size: 14px; }
