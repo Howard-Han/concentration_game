@@ -233,5 +233,38 @@
         "src": "assets/cards/catdog/24.svg"
       }
     ]
+  },
+  {
+    "id": "newgame-01",
+    "name": "遊戲1",
+    "difficulty": "簡單",
+    "cols": 4,
+    "rows": 3,
+    "cards": [
+      {
+        "type": "emoji",
+        "value": "🥰"
+      },
+      {
+        "type": "emoji",
+        "value": "🙂"
+      },
+      {
+        "type": "emoji",
+        "value": "🤔"
+      },
+      {
+        "type": "emoji",
+        "value": "😶‍🌫️"
+      },
+      {
+        "type": "emoji",
+        "value": "😫"
+      },
+      {
+        "type": "emoji",
+        "value": "🫠"
+      }
+    ]
   }
 ]
